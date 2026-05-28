@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>南京林业大学 · 化学工程学院 · 林产化工专业</b><br/>
-  <em>GPA 3.60 · 班级第1 · 专业第2 | CUMCM 省一 · MCM/ICM H奖×2</em>
+  <em>CUMCM 省一 · MCM/ICM H奖×2 · AI for Chemistry</em>
 </p>
 
 <p align="center">
