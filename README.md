@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A227&center=true&vCenter=true&width=435&lines=方绪杰+%C2%B7+Xujie+Fang;NJFU+%C2%B7+%E6%9E%97%E4%BA%A7%E5%8C%96%E5%B7%A5;Math+Modeling+%C2%B7+AI+for+Chemistry" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A227&center=true&vCenter=true&width=435&lines=硅基余烬+%C2%B7+XC+miaow;NJFU+%C2%B7+%E6%9E%97%E4%BA%A7%E5%8C%96%E5%B7%A5;Math+Modeling+%C2%B7+AI+for+Chemistry" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -41,10 +41,11 @@
 |------|------|------|
 | 🌍 国际 | MCM/ICM Honorable Mention (H Award) | 2025, 2026 |
 | 🇨🇳 国家级 | 国家励志奖学金 | 2024-2025 |
+| 🇨🇳 国家级 | MathorCup 全国二等奖 | 2026 |
 | 🏅 省级 | CUMCM 江苏省一等奖 | 2024 |
 | 🏅 省级 | 江苏省高等数学竞赛三等奖 | 2025 |
 | 🏅 省级 | MathorCup 区域赛二等奖 | 2025 |
-| 🏅 省级 | 中国化学奥林匹克竞赛 江苏赛区二等奖 | 高中 |
+| 🏅 省级 | 中国化学奥林匹克竞赛 江苏赛区二等奖 | 2023 |
 
 ---
 
