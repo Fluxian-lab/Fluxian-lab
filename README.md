@@ -29,18 +29,13 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><h2>3.68</h2><sub>GPA · 公开学业记录</sub></td>
-    <td align="center" width="33%"><h2>01</h2><sub>班级排名 · Class rank</sub></td>
-    <td align="center" width="33%"><h2>02</h2><sub>专业排名 · Major rank</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><b>2 × H Award</b><br><sub>MCM/ICM · 2025–2026</sub></td>
-    <td align="center"><b>National II</b><br><sub>MathorCup · 2026</sub></td>
-    <td align="center"><b>Provincial I</b><br><sub>CUMCM · 2025</sub></td>
+    <td align="center" width="33%"><b>2 × H Award</b><br><sub>MCM/ICM · 2025–2026</sub></td>
+    <td align="center" width="33%"><b>National II</b><br><sub>MathorCup · 2026</sub></td>
+    <td align="center" width="33%"><b>Provincial I</b><br><sub>CUMCM · 2025</sub></td>
   </tr>
 </table>
 
-<sub>学业数据沿用<a href="https://xcmiaow.github.io/profile">公开个人资料</a>所列记录，并非实时教务排名。完整经历与证明材料见<a href="https://xcmiaow.github.io/resume-academic">学术简历</a>及<a href="https://xcmiaow.github.io/materials">材料中心</a>。</sub>
+<sub>完整经历与证明材料见<a href="https://xcmiaow.github.io/resume-academic">学术简历</a>及<a href="https://xcmiaow.github.io/materials">材料中心</a>。</sub>
 
 ## 02 / Research · 科学研究
 
