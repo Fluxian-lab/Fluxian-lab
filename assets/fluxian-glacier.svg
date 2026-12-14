@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img" aria-labelledby="title desc">
+<title id="title">FLUXIAN — AI · Science · Creation</title>
+<desc id="desc">A restrained glacier-blue editorial banner with the original FLUXIAN mark and an illustrated black hole.</desc>
+<defs>
+ <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f8ff"/><stop offset=".46" stop-color="#e1edf6"/><stop offset="1" stop-color="#e1edf6"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#91b8d3" stop-opacity=".24"/><stop offset=".55" stop-color="#91b8d3" stop-opacity=".08"/><stop offset="1" stop-color="#91b8d3" stop-opacity="0"/></radialGradient>
+ <linearGradient id="disc" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#91b8d3" stop-opacity=".1"/><stop offset=".27" stop-color="#91b8d3" stop-opacity=".8"/><stop offset=".55" stop-color="#d9f0ff"/><stop offset=".82" stop-color="#91b8d3" stop-opacity=".65"/><stop offset="1" stop-color="#91b8d3" stop-opacity=".12"/></linearGradient>
+ <radialGradient id="shadow"><stop offset=".72" stop-color="#142b3c"/><stop offset=".96" stop-color="#142b3c"/><stop offset="1" stop-color="#c4dced"/></radialGradient>
+ <linearGradient id="fade"><stop stop-color="#e1edf6" stop-opacity=".92"/><stop offset=".55" stop-color="#e1edf6" stop-opacity=".3"/><stop offset="1" stop-color="#e1edf6" stop-opacity="0"/></linearGradient>
+ <clipPath id="frame"><rect x="1" y="1" width="878" height="294" rx="5"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="880" height="296" fill="url(#ground)"/>
+ <ellipse cx="676" cy="146" rx="251" ry="182" fill="url(#nebula)"/>
+ <circle cx="17.0" cy="15.0" r="1.05" fill="#426781" opacity="0.12"/>
+<circle cx="154.5" cy="94.2" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="292.0" cy="173.5" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="429.5" cy="252.7" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="567.0" cy="65.9" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="704.5" cy="145.2" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="842.0" cy="224.4" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="133.6" cy="37.6" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="271.1" cy="116.8" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="408.6" cy="196.1" r="1.05" fill="#426781" opacity="0.21"/>
+<circle cx="546.1" cy="275.3" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="683.6" cy="88.5" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="821.1" cy="167.8" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="112.6" cy="247.0" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="250.1" cy="60.2" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="387.6" cy="139.5" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="525.1" cy="218.7" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="662.6" cy="31.9" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="800.1" cy="111.2" r="1.05" fill="#426781" opacity="0.30"/>
+<circle cx="91.6" cy="190.4" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="229.2" cy="269.6" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="366.7" cy="82.9" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="504.2" cy="162.1" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="641.7" cy="241.3" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="779.2" cy="54.5" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="70.7" cy="133.8" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="208.2" cy="213.0" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="345.7" cy="26.2" r="1.05" fill="#426781" opacity="0.39"/>
+<circle cx="483.2" cy="105.5" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="620.7" cy="184.7" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="758.2" cy="263.9" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="49.7" cy="77.2" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="187.2" cy="156.4" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="324.8" cy="235.6" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="462.3" cy="48.9" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="599.8" cy="128.1" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="737.3" cy="207.3" r="1.05" fill="#426781" opacity="0.16"/>
+<circle cx="28.8" cy="20.5" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="166.3" cy="99.8" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="303.8" cy="179.0" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="441.3" cy="258.2" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="578.8" cy="71.5" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="716.3" cy="150.7" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="853.8" cy="229.9" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="145.3" cy="43.2" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="282.8" cy="122.4" r="1.05" fill="#426781" opacity="0.26"/>
+<circle cx="420.4" cy="201.6" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="557.9" cy="280.9" r="0.5" fill="#426781" opacity="0.34"/>
+<circle cx="695.4" cy="94.1" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="832.9" cy="173.3" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="124.4" cy="252.5" r="0.5" fill="#426781" opacity="0.16"/>
+<circle cx="261.9" cy="65.8" r="0.5" fill="#426781" opacity="0.21"/>
+<circle cx="399.4" cy="145.0" r="0.5" fill="#426781" opacity="0.26"/>
+<circle cx="536.9" cy="224.2" r="0.5" fill="#426781" opacity="0.30"/>
+<circle cx="674.4" cy="37.5" r="1.05" fill="#426781" opacity="0.34"/>
+<circle cx="811.9" cy="116.7" r="0.5" fill="#426781" opacity="0.39"/>
+<circle cx="103.4" cy="195.9" r="0.5" fill="#426781" opacity="0.12"/>
+<circle cx="240.9" cy="275.2" r="0.5" fill="#426781" opacity="0.16"/>
+ <g transform="translate(670 148) rotate(-12)">
+  <ellipse rx="174" ry="43" fill="none" stroke="#91b8d3" opacity=".08" stroke-width="20"/>
+  <ellipse rx="154" ry="37" fill="none" stroke="url(#disc)" opacity=".33" stroke-width="12"/>
+  <ellipse rx="145" ry="34" fill="none" stroke="url(#disc)" opacity=".8" stroke-width="2.4"/>
+  <ellipse rx="130" ry="31" fill="none" stroke="#91b8d3" opacity=".35" stroke-width="1"/>
+  <circle r="78" fill="none" stroke="#91b8d3" opacity=".12" stroke-width="10"/>
+  <circle r="74" fill="url(#shadow)" stroke="#91b8d3" stroke-opacity=".46" stroke-width="1.4"/>
+  <path d="M-146 0 C-146 19 -80 34 0 34 S146 19 146 0" fill="none" stroke="#91b8d3" stroke-opacity=".17" stroke-width="13"/>
+  <path d="M-145 0 C-145 19 -80 34 0 34 S145 19 145 0" fill="none" stroke="url(#disc)" stroke-width="4"/>
+  <path d="M-136 2 C-122 20 -61 29 0 29 S122 20 136 2" fill="none" stroke="#d9f0ff" stroke-opacity=".63" stroke-width="1.1"/>
+  <path d="M-156 -8 C-112 -52 110 -52 156 -8" fill="none" stroke="#91b8d3" stroke-opacity=".15" stroke-width=".8"/>
+  <ellipse rx="182" ry="53" fill="none" stroke="#b5cadb" stroke-opacity=".68" stroke-width=".7"/>
+ </g>
+ <rect width="510" height="296" fill="url(#fade)"/>
+ <g transform="translate(45 40) scale(.45)" color="#1c354c"><g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="round"><path d="M12 54V24A12 12 0 0 1 24 12H54M54 22H24A2 2 0 0 0 22 24V30Q22 34 26 34H48M22 54V48Q22 44 26 44H48M66 12V36A18 18 0 0 0 84 54H108M76 12V36A8 8 0 0 0 84 44H108M12 66V87A21 21 0 0 0 54 87V66M22 66V87A11 11 0 0 0 44 87V66M66 66L80 80M76 66L85 75M108 66L94 80M98 66L89 75M66 108L80 94M76 108L85 99M108 108L94 94M98 108L89 99" stroke-width="3.5"/><path d="M87 80.5L93.5 87L87 93.5L80.5 87Z" stroke-width="2.3"/></g></g>
+ <path d="M116 48H323" stroke="#b5cadb" stroke-width="1"/>
+ <text x="116" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="3.6" fill="#40596c">AI · SCIENCE · CREATION</text>
+ <text x="47" y="154" fill="#1c354c" font-family="Georgia, 'Times New Roman', serif" font-size="70" letter-spacing="6">FLUXIAN</text>
+ <path d="M49 177H421" stroke="#b5cadb"/>
+ <path d="M49 177H113" stroke="#315e7c" stroke-width="1.5"/>
+ <text x="49" y="211" fill="#1c354c" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic">We must know. We shall know.</text>
+ <text x="49" y="236" fill="#40596c" font-family="Georgia, 'Times New Roman', serif" font-size="14">— David Hilbert</text>
+ <path d="M19 32V19H32 M848 19H861V32 M19 264V277H32 M848 277H861V264" fill="none" stroke="#315e7c" stroke-opacity=".65" stroke-width="1.1"/>
+</g>
+<rect x=".5" y=".5" width="879" height="295" rx="5" fill="none" stroke="#b5cadb"/>
+</svg>
